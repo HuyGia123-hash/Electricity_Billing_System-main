@@ -1,0 +1,328 @@
+EXAMINATION 2 – CMP186
+Student name: Thái Bá Đăng Khoa
+Student ID: 2280601544
+
+I. SOFTWARE PROJECT MANAGEMENT
+QUESTION 1: Define the Critical Path. What happens to the project timeline if a task on this path is delayed by two days?
+
+The Critical Path is the longest sequence of dependent tasks in a project schedule. It determines the minimum amount of time required to complete the whole project. The tasks on this path are considered critical because they usually have zero slack or float, meaning they cannot be delayed without affecting the project’s final completion date.
+
+In project management, not all tasks have the same impact on the schedule. Some tasks may have extra time available, so a short delay does not necessarily change the overall deadline. However, tasks on the critical path are different. Because they are directly connected to the project end date, any delay in one of these tasks will usually delay the entire project unless corrective action is taken.
+
+For example, imagine a project with this sequence of dependent tasks: Requirements Analysis, System Design, Development, and Testing. If this sequence forms the critical path, then each activity must finish on time for the next one to start. If the Development task is delayed by two days, then Testing will also start two days later, and the final project delivery date will also move by two days.
+
+This is why identifying the critical path is very important for a project manager. It shows which tasks must be monitored most carefully and where schedule risk is highest. Once the critical path is known, the manager can focus attention, resources, and risk control on those activities. If a delay occurs, possible recovery actions may include adding resources, overlapping tasks where possible, or compressing later tasks, but these actions depend on project constraints.
+
+In summary, the critical path is the chain of tasks that controls the final completion date of the project. If a task on this path is delayed by two days, the overall project timeline will normally also be delayed by two days unless the team successfully adjusts the schedule. 
+
+QUESTION 2: Describe the Forming, Storming, Norming, and Performing stages of team development.
+
+
+The stages Forming, Storming, Norming, and Performing are part of Tuckman’s model of team development. This model explains how a team usually evolves over time, from a newly created group of individuals into a productive and coordinated working team. It is useful in project management because it helps leaders understand team behavior and respond appropriately at each stage.
+
+The first stage is Forming. In this stage, team members are just beginning to know one another and understand the project. People are usually polite, careful, and sometimes uncertain about their roles, the project goals, and the working process. At this point, the team often depends heavily on the leader for direction and structure. The main purpose of this stage is orientation.
+
+The second stage is Storming. This is the stage in which disagreements and tension often appear. Team members may have different opinions about responsibilities, priorities, communication style, or technical decisions. Conflict may arise because individuals are still adjusting to one another and to the working environment. Although this stage can be difficult, it is a normal part of team growth because it reveals important issues that need to be resolved.
+
+The third stage is Norming. During this stage, the team begins to become more stable. Members start to understand each other better, roles become clearer, and communication improves. The group begins to develop trust, shared expectations, and stronger cooperation. Instead of focusing mainly on differences, the team starts working more effectively together.
+
+The fourth stage is Performing. This is the stage where the team becomes mature and productive. Members are more independent, collaboration is strong, and the group can solve problems effectively with less supervision. The team is focused mainly on achieving project goals rather than struggling with internal issues. At this stage, overall performance is usually at its best.
+
+For example, a newly created software development team may first spend time understanding the project and each other, then experience conflict over tools or coding practices, later develop smoother cooperation, and finally work efficiently as a stable team.
+
+In conclusion, the four stages describe the natural development of a team from introduction to maturity. Understanding them helps a project manager guide the team better and create the right support at each phase of development.
+
+II. SOFTWARE PROJECT TRACKING
+
+QUESTION 3: What is Earned Value (EV), and why is it a more accurate measure of progress than simply looking at 'percentage of time elapsed'?
+
+Earned Value (EV) is a project management metric that shows the value of the work that has actually been completed at a given point in time, measured against the original project plan. In simple terms, it helps answer the question: How much planned work has really been finished so far?
+
+This is important because project progress should not be judged only by how much time has passed. A project may appear to be halfway complete just because half of the calendar time has been used, but that does not guarantee that half of the actual work has been done. Earned Value is more accurate because it is based on completed work, not just elapsed time.
+
+For example, suppose a project is planned to last 10 weeks and has a total planned value of 100 units of work. After 5 weeks, 50% of the project time has passed. However, if the team has completed work worth only 30 units, then the Earned Value shows that actual progress is only 30%, not 50%. This gives a much more realistic picture of project status.
+
+Looking only at the percentage of time elapsed can be misleading because time passing does not automatically create project value. A team may spend a lot of time on difficult tasks, face unexpected problems, or fall behind schedule without this being obvious from the calendar alone. EV helps prevent this misunderstanding by linking progress to actual completed deliverables.
+
+Earned Value is also useful because it can be compared with Planned Value (PV) and Actual Cost (AC). Together, these measures help project managers judge whether the team is on schedule, whether progress matches the plan, and whether the project is being completed efficiently.
+
+In conclusion, Earned Value is the planned value of the work actually completed. It is more accurate than the percentage of time elapsed because it measures true progress based on real output rather than simply on how much time has gone by.
+
+QUESTION 4: Define Test Coverage. How does tracking this metric mitigate the risk of a 'false positive' project status?
+Test Coverage is a metric used to measure how much of a software system has been tested. It helps show whether testing activities have reached enough of the product to provide confidence in quality and readiness. Depending on the context, test coverage may refer to coverage of requirements, features, code, test cases, or specific user flows.
+
+There are several forms of test coverage. For example: Requirement coverage measures how many requirements have been tested; Feature coverage measures how many functions or modules have been validated; Code coverage measures how much of the source code was executed during tests; Test case coverage measures how many planned test cases have been run.
+
+Tracking test coverage is important because it helps prevent a false positive project status. A false positive status happens when a project appears healthy, nearly complete, or “green,” even though important parts of the system have not actually been tested. This can lead to dangerous overconfidence.
+
+For example, a team may report that many tests passed, which sounds positive. However, if those tests only covered simple or low-risk areas while critical modules such as login, payment, reporting, or data validation were still untested, then the project is not truly in a safe condition. Without coverage tracking, management may wrongly assume that quality is acceptable.
+
+Test coverage helps reduce this risk by showing what parts of the system have been tested, what parts remain untested, where testing effort is insufficient, and whether quality assurance is progressing in a balanced way. This makes reporting more reliable.
+In conclusion, test coverage is a metric that measures how much of the software has been tested. Tracking it reduces the chance of false confidence by exposing testing gaps and providing a more accurate picture of product quality and project status.
+III. JIRA TOOL
+QUESTION 5: Compare a Scrum Board and a Kanban Board in Jira. In what project scenario would you choose one over the other?
+In Jira, both Scrum Boards and Kanban Boards are visual tools used to manage and track work, but they are based on different agile approaches and support different kinds of project environments.
+
+A Scrum Board is designed for teams that follow the Scrum framework. Scrum organizes work into fixed-length periods called sprints, such as one week or two weeks. At the start of each sprint, the team selects a set of backlog items and commits to completing them during that sprint. Scrum Boards are therefore useful when the team wants structured planning, sprint goals, backlog prioritization, sprint reviews, and retrospectives.
+
+A Kanban Board, in contrast, is designed for continuous flow work. It does not require fixed sprints. Instead, tasks move continuously through stages such as To Do, In Progress, Review, and Done. Kanban focuses on visualizing workflow, limiting work in progress, and improving the smooth movement of tasks through the system.
+
+The main differences between the two are that Scrum Board is sprint-based while Kanban Board is flow-based; Scrum emphasizes planned work for a time-boxed period, while Kanban emphasizes flexible and continuous work handling. Scrum works well when the team can commit to sprint goals, whereas Kanban works better when priorities change frequently.
+
+I would choose a Scrum Board in a project where work is organized into planned development cycles with clear deliverables. For example, if a software team is building new features for an online learning platform over two-week development iterations, Scrum would be a strong choice because the work can be grouped into sprints with measurable goals.
+
+I would choose a Kanban Board in a project where work arrives continuously and often unpredictably. For example, a support or maintenance team that handles production bugs, urgent tickets, infrastructure requests, or customer issues every day would benefit more from Kanban. In this case, strict sprint planning may be less useful than continuous visibility and flexible task movement.
+
+In conclusion, Scrum Boards are more suitable for planned, sprint-based feature development, while Kanban Boards are more suitable for continuous, flexible workflows. The correct choice depends on how work is delivered, how stable priorities are, and whether time-boxed planning is practical for the team.
+
+QUESTION 6: What is a Jira Dashboard, and what are Gadgets? Name two gadgets useful for a Project Lead.
+A Jira Dashboard is a customizable page that displays important project information in one place. It is used to give teams, managers, and project leads a quick visual overview of project status, issue trends, sprint progress, workload, and other useful metrics. Instead of opening many separate pages in Jira, users can view key information directly from the dashboard.
+
+The components shown on a Jira Dashboard are called Gadgets. Gadgets are small widgets that display specific project data in visual or list form. Each gadget serves a particular purpose, such as showing issue counts, filtered issue lists, sprint metrics, burndown data, pie charts, or recent activity.
+
+For a Project Lead, two especially useful gadgets are:
+1.	Sprint Health Gadget This gadget gives a summary of the current sprint and helps the Project Lead quickly understand whether the sprint is healthy or at risk. It can show progress, remaining issues, blocked work, and overall sprint condition. This is useful for daily monitoring because it provides a clear picture of whether the team is on track.
+
+2.	Filter Results Gadget This gadget displays issues based on a saved Jira filter. For example, the Project Lead can create filters for overdue tasks, unresolved high-priority bugs, tasks assigned to a certain team, or issues due this week. This gadget is very practical because it allows focused visibility. Instead of scanning all issues, the Project Lead can immediately see the subset of work that matters most for risk control or decision-making.
+
+
+Other useful gadgets may include Burndown Chart, Pie Chart, Assigned to Me, and Created vs Resolved Chart, but Sprint Health and Filter Results are particularly strong for management use.
+
+In conclusion, a Jira Dashboard is a centralized project overview page, and Gadgets are the widgets used to show project data on it. For a Project Lead, Sprint Health and Filter Results are very useful because they support progress tracking, risk awareness, and issue prioritization.
+
+
+IV. REDMINE TOOL
+
+QUESTION 7: What are Custom Fields, and in what scenarios would you need to create one for a specific Tracker?
+
+In Redmine, Custom Fields are additional user-defined fields created to capture information that is not available in the default system fields. They are important because different teams and issue types often need different types of data, and the built-in Redmine fields may not always be enough.
+
+By default, Redmine issues already contain general fields such as subject, description, status, priority, assignee, and due date. However, some issue categories need more detailed information. That is where custom fields become useful. They allow the system to better match the workflow and reporting needs of a particular project.
+
+Custom fields can be created in many forms, including text fields, long text areas, numbers, dates, boolean values, dropdown lists, and URLs.
+
+A custom field is especially useful when a specific Tracker needs information that other trackers do not. In Redmine, a Tracker represents a type of issue, such as Bug, Feature, Support, or Task. Since these trackers represent different types of work, they often require different supporting details.
+
+For example: A Bug tracker may need custom fields such as Severity, Environment, Browser, or Steps to Reproduce; A Feature tracker may need Business Value, Requested By, or Target Release; A Support tracker may need Customer ID, Service Level, or Affected Client.
+
+Creating tracker-specific custom fields helps keep the issue form relevant and organized. If every issue type displayed every possible custom field, the interface would become cluttered and harder to use. By showing only the fields that matter for that tracker, Redmine becomes more efficient and easier for users to complete accurately.
+
+Custom fields also improve filtering, sorting, and reporting. For example, if all bug issues have a Severity field, project managers can easily find and report on all critical bugs. This improves visibility and decision-making.
+
+In conclusion, custom fields are extra fields created to capture project-specific or issue-specific information. They are needed when a particular tracker requires details beyond Redmine’s default fields, especially to improve accuracy, relevance, and reporting quality.
+
+QUESTION 8: Describe the Activity Stream. How does it help in auditing the daily progress of a software team?
+
+The Activity Stream in Redmine is a chronological feed of recent actions and updates across the project. It shows what has happened over time and provides a quick way to monitor day-to-day activity without opening each issue individually.
+
+The Activity Stream can include many kinds of events, such as creation of new issues, updates to issue status, comments or notes, wiki changes, document uploads, repository commits, and time log entries.
+
+Its main value is transparency. It allows project managers, team leads, and auditors to see what the team has actually been doing. Instead of depending only on verbal reports, they can review recorded project activity and compare it with expected progress.
+
+This helps in auditing daily progress because it answers practical questions such as: Which issues were updated today?; Which tasks moved forward?; Who made recent changes?; Is the team active in the expected project areas?; Are critical tasks receiving attention?.
+
+For example, if a team says that bug fixing is progressing well, the Activity Stream can confirm this by showing new issue comments, status changes, and related commits. If little or no activity appears in an important area, that may indicate a delay or lack of attention.
+
+The Activity Stream is also helpful for identifying patterns. A project lead may notice that certain tasks remain untouched for too long, one issue receives many repeated comments without resolution, activity is concentrated only at the last minute, or some team members are overloaded while others show little activity.
+
+Although the Activity Stream is not a full replacement for formal project reports or metrics, it is a strong supporting tool for daily monitoring and audit visibility.
+
+In conclusion, the Activity Stream is a time-ordered view of recent project actions in Redmine. It helps audit daily team progress by making real work activity visible, improving transparency, and supporting better management oversight.
+
+V. SOFTWARE PROJECT MANAGER WITH JIRA
+
+QUESTION 9: Explain how a PM uses Epics to map high-level business requirements to technical tasks.
+
+In Jira, an Epic is a large unit of work used to represent a significant business goal, product initiative, or major feature area. A Project Manager uses Epics to connect high-level business requirements with the smaller technical tasks that development teams can actually implement and complete.
+
+At the business level, requirements are often broad and strategic. Examples include improving customer onboarding, supporting online course registration, reducing checkout abandonment, or allowing users to manage their own profiles. These goals are too large and abstract to assign directly as one technical task. The PM therefore creates an Epic in Jira to represent each major requirement or initiative.
+
+After the Epic is created, the PM breaks it down into smaller work items, such as user stories, development tasks, bugs, sub-tasks, and technical investigation items.
+
+For example, an Epic called Online Student Registration may contain smaller items such as searching available courses, validating prerequisites, registering selected class, displaying scheduling conflicts, sending confirmation email, and testing registration errors.
+
+This breakdown process creates a clear relationship between business needs and technical work. It improves traceability, which means the team can always see how technical tasks connect back to a larger business objective.
+
+Epics also help the PM with prioritization, release planning, sprint organization, stakeholder communication, and progress reporting. For example, when management asks how far the team is on the course registration feature, the PM can look at the Epic and immediately review the progress of all linked stories and tasks.
+
+Without Epics, technical tasks may become disconnected from business purpose. The team might still complete many tasks, but it would be harder to explain how those tasks contribute to larger business value.
+
+In conclusion, a PM uses Epics in Jira as a bridge between high-level business requirements and the detailed technical tasks needed for implementation. This creates better organization, clearer traceability, and stronger alignment between business strategy and day-to-day development work.
+
+QUESTION 10: How does a PM track 'Technical Debt' in Jira? (e.g., using specific Labels or Issue Types).
+
+A Project Manager tracks Technical Debt in Jira by making it visible, structured, and manageable through the issue tracking system. Technical debt refers to the future cost created when a team chooses a quick or easy solution now instead of a cleaner and more maintainable long-term one. If it is not tracked, it can quietly grow and later slow down development, increase bugs, and reduce code quality.
+
+There are several practical ways a PM can track technical debt in Jira.
+
+1.	Using Specific Labels A PM can apply labels such as technical-debt, refactor, cleanup, legacy-code, or architecture-fix. These labels help the team quickly search for and group debt-related work.
+
+2.	Using a Dedicated Issue Type A stronger method is to create a separate issue type such as Technical Debt, Refactoring, or Code Improvement. This makes technical debt more visible and prevents it from being hidden inside normal tasks or bug reports.
+
+
+3.	Using Components or Custom Fields Technical debt can also be categorized by system area using components such as frontend, backend, database, security, or infrastructure. A custom field can store information such as severity, risk level, estimated effort, impact on performance, or maintainability concerns.
+
+4.	Using Filters and Dashboards The PM can create Jira filters such as Open Technical Debt Issues, High Priority Technical Debt, Technical Debt by Component, or Technical Debt Due This Sprint. These filters can be added to dashboards so the team and managers can monitor debt regularly.
+
+
+5. Including Technical Debt in the Backlog and Sprint Planning Tracking technical debt is not enough unless it is also planned as real work. A good PM makes sure debt items are included in the backlog and may reserve some sprint capacity to address them. This helps prevent technical debt from being postponed forever.
+For example, if a team keeps delaying refactoring in a fragile payment module, future changes in that module may become slower and riskier. Tracking that debt in Jira makes the problem visible and creates pressure to address it before it becomes more expensive.
+In conclusion, a PM tracks technical debt in Jira by using labels, issue types, components, custom fields, filters, dashboards, and planning practices. This turns hidden code quality problems into visible work items that can be prioritized and managed properly.
+VI. WIREFRAME DESIGN
+QUESTION 11: What is the role of Whitespace (Negative Space) in a wireframe layout?
+Whitespace, also called Negative Space, is the empty space between elements in a design. Even though it does not contain visible content such as text or images, it plays a major role in making a wireframe clear, readable, and well organized.
+One of the main functions of whitespace is to create structure. It separates sections and helps users understand which elements belong together. For example, when a title, description, and button are grouped with consistent spacing, users naturally see them as one information block. Without enough space, the layout can become crowded and confusing.
+Whitespace also improves visual hierarchy. Important elements often need room around them so they stand out. In a wireframe, this is especially useful because colors and final styling may not yet be applied. Proper spacing alone can already show which areas are more important and where the user’s attention should go first.
+Another important role is improving readability and screen scanning. Users do not read interfaces the same way they read books. They scan quickly for key content, actions, and sections. Whitespace helps them do that by reducing visual overload and making the layout easier to process.
+Whitespace also contributes to the overall quality of the design. A screen with balanced spacing feels cleaner, calmer, and more professional. A screen with little or poor spacing may feel stressful and difficult to use, even if it contains all the necessary information.
+
+For example, in a sign-up form, whitespace between labels, input fields, and the submit button helps guide the user through the process more naturally. In a dashboard, whitespace separates charts, menus, and data cards so the interface does not feel overloaded.
+
+In conclusion, whitespace in a wireframe is not wasted space. It is an essential design tool that improves structure, readability, grouping, hierarchy, and overall usability.
+
+QUESTION 12: What is the 'Mobile-First' approach to wireframing, and why is it often preferred over starting with a desktop view?
+
+The Mobile-First approach to wireframing means designing the interface for the smallest screen first, usually a smartphone, and then expanding the design for larger devices such as tablets and desktops. It starts with the most limited space and builds upward.
+
+This approach is often preferred because designing for mobile forces the designer to focus on the most essential content and actions. Since there is very little space, only the most important elements can be included. This encourages better prioritization and avoids unnecessary complexity.
+
+If a designer starts with a desktop view, it is easy to place too much content, too many buttons, or too much navigation on the screen. Later, reducing that design for mobile can be difficult and may lead to cluttered or confusing small-screen layouts. In contrast, starting with mobile encourages a cleaner foundation that can be expanded more naturally.
+
+Mobile-first is also preferred because many users today access web applications through smartphones. Designing from the mobile perspective first helps ensure the product works well for real user behavior and supports modern responsive design practices.
+
+For example, on mobile, navigation may appear as a simple menu icon or a compact bottom navigation bar. On desktop, the same design can be expanded into a full top navigation system. Starting with mobile helps define the core navigation logic before more screen space is available.
+
+Another benefit is that mobile-first design often improves performance thinking and simplicity. It encourages designers to question what is truly necessary and to reduce visual and functional overload.
+
+In conclusion, the mobile-first approach begins with the smallest screen and prioritizes essential content first. It is often preferred because it creates more focused, responsive, and user-centered layouts that can scale more effectively to larger screens.
+
+VII. MOCKUP DESIGN
+
+QUESTION 13: What is a Color Palette, and why is it essential for maintaining brand consistency across different screens?
+
+A Color Palette is a selected set of colors used consistently throughout a product, interface, or brand. It typically includes primary colors, secondary colors, accent colors, neutral tones, background colors, and text colors.
+
+The purpose of a color palette is to establish a controlled visual language. Instead of choosing colors freely on each screen, designers follow the palette so the entire product looks unified and recognizable.
+
+A color palette is essential for brand consistency because it helps make sure all screens feel like parts of the same system. When users move from one page to another, they should experience the same visual identity. If each screen uses random or inconsistent colors, the product may look disconnected, confusing, or unprofessional.
+
+For example, if a company’s brand color is blue, that blue may appear in main buttons, links, active states, and key highlights across many screens. This repetition helps users recognize the brand and trust the product more easily.
+
+A color palette also supports usability and accessibility. Colors are not only decorative; they also communicate meaning. Success states, warning messages, error indicators, and disabled controls all depend on consistent color use. Good palettes also help maintain readable contrast between text and background.
+
+In mockup design, the color palette is especially important because mockups represent the interface much more realistically than wireframes. They are often used for approval, presentation, and developer handoff. A consistent palette at the mockup stage supports smoother implementation later.
+
+In conclusion, a color palette is a defined set of colors used across a product. It is essential for maintaining brand consistency, visual coherence, usability, and a professional look across different screens.
+
+QUESTION 14: How does a mock-up help a Software Developer estimate the CSS and front-end effort more accurately than a wireframe?
+
+A mock-up helps a software developer estimate CSS and front-end effort more accurately because it contains much more visual detail than a wireframe. While a wireframe mainly shows structure and content placement, a mock-up shows a closer-to-final version of the user interface.
+A wireframe usually communicates the overall layout, where content blocks appear, the approximate structure of the page, and the key interaction areas. A mock-up goes further by showing colors, typography, spacing, alignment, button styles, icons, images, visual hierarchy, and often different UI states.
+
+These details strongly influence front-end development effort. A simple block in a wireframe may become a highly styled component in the mock-up, including shadows, hover effects, rounded corners, gradients, responsive adjustments, and multiple state variations.
+
+This means a developer can use the mock-up to estimate how much CSS needs to be written, how many reusable components are possible, how complex the responsive layout will be, how much visual polish is required, and whether additional front-end libraries or design systems may be needed.
+
+For example, a wireframe may show a product card as a simple box, but the mock-up may reveal that the card includes an image, price badge, discount label, hover effect, action button, and responsive layout behavior. That gives the developer a far more realistic understanding of the work required.
+
+Mock-ups also reduce uncertainty between designers and developers. When details are visible early, fewer assumptions are needed, which makes effort estimation more reliable.
+
+In conclusion, a mock-up helps developers estimate CSS and front-end work more accurately because it reveals the real visual complexity of the interface. Compared with a wireframe, it gives a much stronger basis for implementation planning.
+
+VIII. PROTOTYPE DESIGN
+
+QUESTION 15: What is a 'Click-through' Prototype, and what specific user experience (UX) elements does it help validate?
+
+A Click-through Prototype is an interactive prototype that allows users to click through screens and interface elements as if they were using a real application. It simulates navigation and user flow, but it usually does not include full backend logic, database interaction, or complete system functionality.
+
+The main purpose of a click-through prototype is to validate the user experience (UX) before actual development begins. Because users can interact with it, the design team can observe whether the product flow is understandable and whether key user journeys make sense.
+
+A click-through prototype helps validate several specific UX elements, including navigation flow, task flow, screen sequence, button placement and labels, information hierarchy, and general usability.
+
+For example, in an online shopping system, a click-through prototype can test the path from product browsing to product detail, then to cart, and finally to checkout. If users get lost during this process, the design can be improved before coding starts.
+
+This is very valuable because UX problems are much cheaper to fix in prototyping than after full development.
+
+In conclusion, a click-through prototype is an interactive simulation of the product flow. It helps validate navigation, usability, task completion paths, information hierarchy, and other important UX decisions before the real system is built.
+
+QUESTION 16: How can a prototype be used to generate more accurate Cost and Time Estimates for the development phase?
+
+A prototype can be used to generate more accurate Cost and Time Estimates because it makes the product concept more concrete and easier for the team to evaluate. Estimating directly from written requirements often leads to uncertainty because many details remain unclear. A prototype reduces that uncertainty by showing the expected screens, interactions, and user flow more clearly.
+
+One of its main benefits is scope clarity. A prototype helps the team understand how many screens the product includes, how those screens connect, what interactions must be supported, and how complicated the overall flow is. This makes it easier to estimate the amount of work involved.
+
+A prototype also helps reveal interaction complexity. Some features may look simple when described in text but become much more complex when visualized. For example, a booking process may actually involve multiple steps, input validation, conditional branching, confirmation overlays, and possible error states. These details directly affect development effort.
+
+Another benefit is early issue discovery. During prototype review, stakeholders and developers may notice unclear requirements, missing steps, or confusing flows. Solving these problems before development begins helps prevent rework later, which improves the accuracy of cost and time estimation.
+
+Prototypes also support better resource planning. The team can estimate how much work will be needed for frontend, backend, testing, UI refinement, integration, and user acceptance support.
+
+Additionally, prototypes improve stakeholder alignment. When stakeholders can see and interact with a prototype, they are more likely to confirm or correct requirements early. This reduces the risk of late major changes, which are one of the biggest reasons project estimates fail.
+
+In conclusion, a prototype helps generate more accurate development estimates by reducing ambiguity, exposing real interaction complexity, and aligning team understanding before coding begins. It provides a stronger foundation for planning both cost and time.
+
+IX. BALSAMIQ TOOLS
+
+QUESTION 17: What is the 'Placeholder' control, and why is it vital for representing images or complex charts in early requirements?
+
+In Balsamiq, the Placeholder control is a simple visual element used to represent content that will exist later, such as images, charts, videos, maps, diagrams, or other complex visual components. It is not intended to display the final content itself. Instead, it marks where that content will appear and how much space it may require.
+
+This is especially important during the early requirements stage, when the design team often knows that a certain screen will include an image or chart, but the final version of that content is not yet ready. Rather than leaving the space blank or creating unnecessary design detail too early, the placeholder allows the team to preserve structure and communicate intent.
+
+For example, if a dashboard screen will later contain a revenue chart, a placeholder can show where that chart belongs and how much area it may need. This helps the team discuss layout, content hierarchy, and screen balance without getting distracted by final graphic design.
+
+Placeholders are vital because they reserve space for future complex content, keep the wireframe focused on structure, support early requirement discussions, and prevent important visual components from being forgotten.
+
+They are particularly useful for complex charts because those charts often affect screen layout significantly. Even if the exact data visualization is not ready, the team still needs to plan around its presence.
+
+In conclusion, the Placeholder control in Balsamiq is a temporary representation of future visual content. It is vital because it helps teams plan structure and communicate intended layout clearly before final images or charts are available.
+
+QUESTION 18: How does Balsamiq support Version Control or 'Revisions'? (e.g., branching or snapshots).
+
+Balsamiq supports Version Control or Revisions in a simpler and more design-focused way than source code tools like Git. Its purpose is not to provide full distributed branching and merging for software development, but to help teams preserve, review, and compare design changes over time.
+
+In design work, revisions are very important because wireframes often change after feedback, discussions, user testing, or requirement updates. If earlier versions are not saved, the team may lose useful design ideas or struggle to explain how the design evolved.
+
+Balsamiq mainly supports revisions through saved versions, design history, snapshots, or similar preserved states of the mockup. This allows teams to compare earlier and later versions of a screen. For example, if a client asks for a major change in the navigation layout, the team can still keep the previous design version for reference. This is helpful for comparing alternatives, restoring earlier ideas, understanding design evolution, and supporting design review discussions.
+
+It is important to note that Balsamiq is not the same as Git. It does not focus on advanced version control workflows like complex branching and merging across many contributors in the same technical sense. Its revision support is more lightweight and suitable for design iteration rather than code management.
+
+However, for many design teams, snapshots and revision history are sufficient because they mainly need to preserve major design stages and compare changes visually.
+
+In conclusion, Balsamiq supports revisions mainly through saved versions, history, and snapshots rather than full code-style version control. This makes it useful for tracking design evolution and preserving earlier wireframe work during the design process.
+
+X. FIGMA TOOLS
+
+QUESTION 19: Explain the relationship between Padding and Gap settings within an Auto Layout Frame.
+
+In Figma, Auto Layout is a feature that automatically arranges and spaces items inside a frame. It is commonly used to design structured components such as buttons, cards, lists, navigation bars, and form layouts. Two of the most important spacing settings in Auto Layout are Padding and Gap.
+
+Padding is the space between the content inside the frame and the outer edges of that frame. It controls how far the inner elements sit from the boundary. For example, if a button contains text, padding determines how much empty space appears between the text and the button border.
+
+Gap is the space between child elements inside the Auto Layout frame. For example, if a horizontal Auto Layout contains an icon and a label, the gap controls the spacing between those two elements.
+
+The relationship between them is simple but important: Padding controls edge-to-content spacing; Gap controls content-to-content spacing.
+
+Both are necessary for a clean and balanced layout. If padding is too small, the content may feel cramped against the edges. If gap is too small, the child elements may feel crowded together. If either one is too large, the component may look disconnected or oversized.
+
+For example, in a card layout, padding controls the distance from the card border to the internal content, while gap controls the spacing between the title, description, image, and buttons inside the card.
+
+This relationship matters because consistent spacing is an important part of design systems and professional UI design. Proper use of padding and gap makes components easier to read, easier to scale, and easier to maintain.
+
+In conclusion, padding and gap are both spacing controls within Auto Layout, but they serve different roles. Padding creates space between the frame edge and its contents, while gap creates space between the contents themselves. Together, they help create structured, balanced, and consistent interface designs.
+
+QUESTION 20: How do Overlays work in Figma prototyping? Give an example of a UI element that should be treated as an overlay.
+
+In Figma prototyping, an Overlay is a temporary interface layer that appears on top of the current screen instead of replacing it completely. It allows designers to simulate contextual interactions where the user should remain on the same page but see an additional UI element for a short time.
+
+This is different from normal navigation. In standard navigation, clicking a button usually moves the user to a completely different frame or page. With an overlay, the main screen remains visible underneath, and the new element appears above it. This makes the interaction feel more natural and more similar to how many real interfaces work.
+
+Overlays are useful for elements such as modal dialogs, dropdown menus, pop-up confirmations, date pickers, tooltips, side panels, and small settings windows.
+
+A strong example is a dropdown menu opened from a profile icon. This should be treated as an overlay because the user does not need a whole new page just to choose actions such as Profile, Settings, or Logout. The menu should appear temporarily above the current screen, and clicking outside it should close it.
+
+Another common example is a confirmation modal, such as “Are you sure you want to delete this file?” This is also best treated as an overlay because it is a temporary interaction that interrupts the current screen briefly without replacing it.
+
+Using overlays in Figma makes prototypes more realistic. It helps teams test whether these temporary interactions appear in the right place, feel intuitive, and preserve the user’s context correctly.
+
+In conclusion, overlays in Figma are temporary UI layers shown above the current frame. They are best used for contextual interface elements such as dropdown menus or modal dialogs that should appear without taking the user to an entirely separate screen.
